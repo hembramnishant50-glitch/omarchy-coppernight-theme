@@ -180,11 +180,41 @@ bash ~/.config/omarchy/themes/coppernight/fastfetch/remove.sh
 
 ## 壁紙 · Wallpapers
 
-| Preview | File | Resolution |
-| :---: | --- | :---: |
-| <img src="backgrounds/alley-portrait.jpg" alt="alley-portrait" width="280" /> | `backgrounds/alley-portrait.jpg` | `3840x2160` |
-| <img src="backgrounds/black-cats.jpg" alt="black-cats" width="280" /> | `backgrounds/black-cats.jpg` | `3840x2160` |
-| <img src="backgrounds/glowing-katana.jpg" alt="glowing-katana" width="280" /> | `backgrounds/glowing-katana.jpg` | `3840x2160` |
+<sub>Three bundled 4K progressive JPEGs (`3840×2160`) stored in [`backgrounds/`](backgrounds/). Click any image to open full resolution.</sub>
+
+<br />
+
+<table>
+  <tr>
+    <th align="center" width="33%"><b>一 · Alley Portrait</b></th>
+    <th align="center" width="33%"><b>二 · Black Cats</b></th>
+    <th align="center" width="33%"><b>三 · Glowing Katana</b></th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="backgrounds/alley-portrait.jpg">
+        <img src="backgrounds/alley-portrait.jpg" alt="Alley Portrait wallpaper" width="100%" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="backgrounds/black-cats.jpg">
+        <img src="backgrounds/black-cats.jpg" alt="Black Cats wallpaper" width="100%" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="backgrounds/glowing-katana.jpg">
+        <img src="backgrounds/glowing-katana.jpg" alt="Glowing Katana wallpaper" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><code>alley-portrait.jpg</code><br /><sub>3840×2160 · 1.8 MB</sub></td>
+    <td align="center"><code>black-cats.jpg</code><br /><sub>3840×2160 · 1.8 MB</sub></td>
+    <td align="center"><code>glowing-katana.jpg</code><br /><sub>3840×2160 · 2.2 MB</sub></td>
+  </tr>
+</table>
+
+<sub>Drop additional wallpapers into <code>~/.config/omarchy/themes/coppernight/backgrounds/</code> and cycle them from the Omarchy wallpaper picker.</sub>
 
 <div align="right"><sub><a href="#top">↑ 上へ · back to top</a></sub></div>
 
