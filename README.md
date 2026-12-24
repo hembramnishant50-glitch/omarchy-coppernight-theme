@@ -103,35 +103,9 @@ omarchy theme set coppernight
 
 A custom Omarchy Fastfetch layout lives in [`fastfetch/`](fastfetch/) with rounded indigo box borders (`#5b6078`), Japanese section titles, truecolor Coppernight accents, and a transparent **Tanjiro Kamado** logo.
 
-<table>
-  <tr>
-    <td align="center" width="260">
-      <img src="fastfetch/tanjiro-kamado.png" alt="Tanjiro Kamado Fastfetch logo" width="210" />
-    </td>
-    <td>
-
-```text
-╭── 銅夜 · Coppernight ──────────────────────────────╮
-│ ✿  user@host
-╰────────────────────────────────────────────────────╯
-
-╭─ 器 · Hardware ────────────────────────────────────╮
-│   PC · CPU · GPU · SCR · SSD · RAM     (#fab387)
-╰────────────────────────────────────────────────────╯
-
-╭─ 系 · Software ────────────────────────────────────╮
-│   OS · CH · KRN · WM · PKG · TRM · THM (#8aadf4)
-╰────────────────────────────────────────────────────╯
-
-╭─ 時 · Uptime & Update ─────────────────────────────╮
-│   AGE · UP · UPD                       (#c6a0f6)
-╰────────────────────────────────────────────────────╯
-  色   ●  ●  ●  ●  ●  ●  ●  ●
-```
-
-</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="previews/fastfetch.png" alt="Coppernight Fastfetch preview in Omarchy" width="100%" />
+</p>
 
 ### Install Fastfetch
 
@@ -199,7 +173,7 @@ bash ~/.config/omarchy/themes/coppernight/fastfetch/remove.sh
 | **Terminals & CLI** | `alacritty.toml`, `foot.ini`, `ghostty.conf`, `kitty.conf`, `gum_env.lua`, `btop.theme` |
 | **Editors & Apps** | `neovim.lua`, `vscode-theme.json`, `obsidian.css` *(dark + `Copper Day` light)*, `claude.json`, `pi.json`, `herdr-app.json` |
 | **Fastfetch** | `fastfetch/config.jsonc`, `fastfetch/tanjiro-kamado.png`, `fastfetch/install.sh`, `fastfetch/remove.sh` |
-| **Previews** | `preview.png`, `previews/menu.png`, `previews/btop.png`, `previews/nvim.png` |
+| **Previews** | `preview.png`, `previews/menu.png`, `previews/btop.png`, `previews/nvim.png`, `previews/fastfetch.png` |
 | **Wallpapers** | `backgrounds/alley-portrait.jpg`, `backgrounds/black-cats.jpg`, `backgrounds/glowing-katana.jpg` |
 
 ---
