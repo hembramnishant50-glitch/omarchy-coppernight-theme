@@ -23,9 +23,9 @@
 
 <br />
 
+[導入 Install](#導入--installation) &nbsp;·&nbsp;
 [美学 Philosophy](#美学--philosophy) &nbsp;·&nbsp;
 [見本 Previews](#見本--theme-previews) &nbsp;·&nbsp;
-[導入 Install](#導入--installation) &nbsp;·&nbsp;
 [紋 Fastfetch](#紋--fastfetch) &nbsp;·&nbsp;
 [色彩 Palette](#色彩--color-palette) &nbsp;·&nbsp;
 [壁紙 Wallpapers](#壁紙--wallpapers)
@@ -35,6 +35,34 @@
 <img src="preview.png" alt="Coppernight Omarchy theme preview" width="100%" />
 
 </div>
+
+---
+
+## 導入 · Installation
+
+### 一 · Full Install (All Custom Overrides) — Recommended
+
+> **Recommended** — preserves every custom override: Hyprland blur, shadows, and macOS-style animations, `0.9` terminal opacity, Kitty beam cursor trail, transparent `gum` widgets, and LazyVim highlight groups.
+
+```bash
+git clone --depth 1 https://github.com/hembramnishant50-glitch/omarchy-coppernight-theme /tmp/coppernight
+rm -rf ~/.config/omarchy/themes/coppernight
+mkdir -p ~/.config/omarchy/themes/coppernight
+cp -a /tmp/coppernight/. ~/.config/omarchy/themes/coppernight/
+rm -rf ~/.config/omarchy/themes/coppernight/.git /tmp/coppernight
+omarchy theme set coppernight
+```
+
+### 二 · Standard Omarchy Install
+
+```bash
+omarchy theme install https://github.com/hembramnishant50-glitch/omarchy-coppernight-theme
+omarchy theme set coppernight
+```
+
+> **Note:** When installing from a git repo, Omarchy automatically skips `*.lua` (`hyprland.lua`, `gum_env.lua`, `neovim.lua`) and terminal configs (`alacritty.toml`, `foot.ini`, `ghostty.conf`, `kitty.conf`) and regenerates them from `colors.toml`.
+
+<div align="right"><sub><a href="#top">↑ 上へ · back to top</a></sub></div>
 
 ---
 
@@ -66,34 +94,6 @@ Coppernight keeps the canvas quiet in deep indigo (`#11111b`), reserves **copper
 <p align="center">
   <img src="previews/nvim.png" alt="Coppernight Neovim LazyVim preview" width="100%" />
 </p>
-
-<div align="right"><sub><a href="#top">↑ 上へ · back to top</a></sub></div>
-
----
-
-## 導入 · Installation
-
-### 一 · Standard Omarchy Install
-
-```bash
-omarchy theme install https://github.com/hembramnishant50-glitch/omarchy-coppernight-theme
-omarchy theme set coppernight
-```
-
-> **Note:** When installing from a git repo, Omarchy automatically skips `*.lua` (`hyprland.lua`, `gum_env.lua`, `neovim.lua`) and terminal configs (`alacritty.toml`, `foot.ini`, `ghostty.conf`, `kitty.conf`) and regenerates them from `colors.toml`.
-
-### 二 · Full Install (All Custom Overrides)
-
-To keep **every** customization — Hyprland blur, shadows, and macOS-style animations, `0.9` terminal opacity, Kitty beam cursor trail, transparent `gum` widgets, and LazyVim highlight groups — copy the theme without `.git`:
-
-```bash
-git clone --depth 1 https://github.com/hembramnishant50-glitch/omarchy-coppernight-theme /tmp/coppernight
-rm -rf ~/.config/omarchy/themes/coppernight
-mkdir -p ~/.config/omarchy/themes/coppernight
-cp -a /tmp/coppernight/. ~/.config/omarchy/themes/coppernight/
-rm -rf ~/.config/omarchy/themes/coppernight/.git /tmp/coppernight
-omarchy theme set coppernight
-```
 
 <div align="right"><sub><a href="#top">↑ 上へ · back to top</a></sub></div>
 
