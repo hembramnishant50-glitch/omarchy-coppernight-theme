@@ -1,0 +1,165 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "kitty-direct",
+    "source": "~/.config/fastfetch/tanjiro-kamado.png",
+    "width": 34,
+    "preserveAspectRatio": true,
+    "padding": {
+      "top": 2,
+      "left": 2,
+      "right": 4
+    }
+  },
+  "display": {
+    "disableLinewrap": true,
+    "separator": "  ",
+    "color": {
+      "separator": "38;2;91;96;120",
+      "output": "38;2;202;211;245"
+    }
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;91;96;120m╭── \u001b[1;38;2;250;179;135m銅夜 \u001b[0;38;2;198;160;246m· \u001b[1;38;2;202;211;245mCoppernight \u001b[0;38;2;91;96;120m──────────────────────────────╮\u001b[0m"
+    },
+    {
+      "type": "title",
+      "key": "\u001b[38;2;91;96;120m│\u001b[0m \u001b[38;2;237;135;150m✿\u001b[0m ",
+      "format": "\u001b[1;38;2;250;179;135m{user-name}\u001b[0;38;2;91;96;120m@\u001b[38;2;138;173;244m{host-name}\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;91;96;120m╰────────────────────────────────────────────────────╯\u001b[0m"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;91;96;120m╭─ \u001b[1;38;2;250;179;135m器 · Hardware \u001b[0;38;2;91;96;120m────────────────────────────────────╮\u001b[0m"
+    },
+    {
+      "type": "host",
+      "key": "│   PC ",
+      "keyColor": "38;2;250;179;135"
+    },
+    {
+      "type": "command",
+      "key": "│   CPU",
+      "keyColor": "38;2;250;179;135",
+      "text": "omarchy-branding-about-cpu name"
+    },
+    {
+      "type": "command",
+      "key": "│   ",
+      "format": "{#38;2;165;173;203}{result}{#}",
+      "text": "omarchy-branding-about-cpu details"
+    },
+    {
+      "type": "gpu",
+      "key": "│   GPU",
+      "detectionMethod": "pci",
+      "format": "{name}",
+      "keyColor": "38;2;250;179;135"
+    },
+    {
+      "type": "display",
+      "key": "│ 󱄄  SCR",
+      "keyColor": "38;2;250;179;135"
+    },
+    {
+      "type": "disk",
+      "key": "│ 󰋊  SSD",
+      "keyColor": "38;2;250;179;135"
+    },
+    {
+      "type": "memory",
+      "key": "│   RAM",
+      "keyColor": "38;2;250;179;135"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;91;96;120m╰────────────────────────────────────────────────────╯\u001b[0m"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;91;96;120m╭─ \u001b[1;38;2;138;173;244m系 · Software \u001b[0;38;2;91;96;120m────────────────────────────────────╮\u001b[0m"
+    },
+    {
+      "type": "command",
+      "key": "│ \ue900  OS ",
+      "keyColor": "38;2;138;173;244",
+      "text": "version=$(omarchy-version) && echo \"Omarchy $version\""
+    },
+    {
+      "type": "command",
+      "key": "│ 󰔫  CH ",
+      "keyColor": "38;2;138;173;244",
+      "text": "omarchy-version-channel"
+    },
+    {
+      "type": "kernel",
+      "key": "│   KRN",
+      "keyColor": "38;2;138;173;244"
+    },
+    {
+      "type": "wm",
+      "key": "│   WM ",
+      "keyColor": "38;2;138;173;244"
+    },
+    {
+      "type": "packages",
+      "key": "│ 󰏖  PKG",
+      "keyColor": "38;2;138;173;244"
+    },
+    {
+      "type": "terminal",
+      "key": "│   TRM",
+      "keyColor": "38;2;138;173;244"
+    },
+    {
+      "type": "command",
+      "key": "│ 󰸌  THM",
+      "keyColor": "38;2;138;173;244",
+      "text": "omarchy-theme-current"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;91;96;120m╰────────────────────────────────────────────────────╯\u001b[0m"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;91;96;120m╭─ \u001b[1;38;2;198;160;246m時 · Uptime & Update \u001b[0;38;2;91;96;120m─────────────────────────────╮\u001b[0m"
+    },
+    {
+      "type": "command",
+      "key": "│ 󱦟  AGE",
+      "keyColor": "38;2;198;160;246",
+      "text": "days=$(( ($(date +%s) - $(stat -c %W /var/log)) / 86400 )); omarchy-i18n --count \"$days\" about.days \"$days\""
+    },
+    {
+      "type": "command",
+      "key": "│ 󱫐  UP ",
+      "keyColor": "38;2;198;160;246",
+      "text": "up=$(cut -d. -f1 /proc/uptime); d=$((up / 86400)); h=$((up % 86400 / 3600)); m=$((up % 3600 / 60)); if [ \"$d\" -gt 0 ]; then omarchy-i18n agents.durationDaysHours \"$d\" \"$h\"; elif [ \"$h\" -gt 0 ]; then omarchy-i18n battery.durationHoursMinutes \"$h\" \"$m\"; else omarchy-i18n battery.durationMinutes \"$m\"; fi"
+    },
+    {
+      "type": "command",
+      "key": "│   UPD",
+      "keyColor": "38;2;198;160;246",
+      "text": "omarchy-version-pkgs"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;91;96;120m╰────────────────────────────────────────────────────╯\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "  \u001b[38;2;165;173;203m色\u001b[0m   \u001b[38;2;237;135;150m\u001b[0m  \u001b[38;2;250;179;135m\u001b[0m  \u001b[38;2;238;212;159m\u001b[0m  \u001b[38;2;166;218;149m\u001b[0m  \u001b[38;2;139;213;202m\u001b[0m  \u001b[38;2;138;173;244m\u001b[0m  \u001b[38;2;198;160;246m\u001b[0m  \u001b[38;2;202;211;245m\u001b[0m"
+    },
+    "break"
+  ]
+}
