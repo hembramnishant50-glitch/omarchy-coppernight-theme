@@ -15,7 +15,7 @@ hl.config({
   },
 
   decoration = {
-    rounding = 16,
+    rounding = 0,
     rounding_power = 2.0,
 
     active_opacity = 1.0,
@@ -56,7 +56,7 @@ hl.config({
     },
     groupbar = {
       gradients = true,
-      gradient_rounding = 14,
+      gradient_rounding = 0,
       gradient_round_only_edges = true,
     },
   },
@@ -85,7 +85,7 @@ hl.animation({ leaf = "windowsIn", enabled = true, speed = 4.5, bezier = "macSpr
 hl.animation({ leaf = "windowsOut", enabled = true, speed = 3.5, bezier = "macEaseOut", style = "slidefade" })
 hl.animation({ leaf = "windowsMove", enabled = true, speed = 4, bezier = "macEase", style = "slide" })
 hl.animation({ leaf = "border", enabled = true, speed = 8, bezier = "macEaseOut" })
-hl.animation({ leaf = "borderangle", enabled = true, speed = 12, bezier = "linear", style = "loop" })
+hl.animation({ leaf = "borderangle", enabled = false })
 hl.animation({ leaf = "fade", enabled = true, speed = 5, bezier = "macEaseOut" })
 hl.animation({ leaf = "fadeIn", enabled = true, speed = 5, bezier = "macEaseOut" })
 hl.animation({ leaf = "fadeOut", enabled = true, speed = 3, bezier = "macSpaces" })

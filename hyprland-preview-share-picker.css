@@ -19,6 +19,7 @@
 .window {
   background: alpha(@background, 0.95);
   border: solid 2px @accent;
+  border-radius: 0;
   margin: 4px;
   padding: 18px;
 }
@@ -58,7 +59,7 @@ flowboxchild > .card, button > .card {
     transition: all 0.2s ease;
     border: solid 2px transparent;
     border-color: @background;
-    border-radius: 5px;
+    border-radius: 0;
     background-color: @card_bg;
     padding: 5px;
 }
@@ -68,12 +69,12 @@ flowboxchild:hover > .card, button:hover > .card, flowboxchild:active > .card, f
 }
 
 .image {
-    border-radius: 5px;
+    border-radius: 0;
 }
 
 .region-button {
     padding: 0.5rem 1rem;
-    border-radius: 5px;
+    border-radius: 0;
     background-color: @accent;
     color: @text_dark;
     transition: all 0.2s ease;

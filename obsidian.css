@@ -1,6 +1,6 @@
 /* Coppernight Theme for Obsidian */
 
-.theme-dark, .theme-light {
+.theme-dark {
   /* Core colors */
   --background-primary: #11111b;
   --background-primary-alt: #11111b;
@@ -35,6 +35,12 @@
 
   /* Code */
   --code-normal: #8bd5ca;
+  --syntax-keyword: #ed8796;
+  --syntax-string: #a6da95;
+  --syntax-number: #eed49f;
+  --syntax-comment: #a5adcb;
+  --syntax-operator: #8aadf4;
+  --syntax-def: #8aadf4;
 
   /* Errors and success */
   --text-error: #ed8796;
@@ -53,6 +59,65 @@
   --graph-node-attachment: #a6da95;
 }
 
+.theme-light {
+  /* Core colors (Copper Day variant) */
+  --background-primary: #f5f0e8;
+  --background-primary-alt: #efe7da;
+  --background-secondary: #ebe2d3;
+  --background-secondary-alt: #e3d8c6;
+  --text-normal: #1e1e2e;
+
+  /* Selection colors */
+  --text-selection: #e6d2c0;
+
+  /* Border color */
+  --background-modifier-border: #c9bfb0;
+
+  /* Semantic heading colors */
+  --text-title-h1: #b83b54;
+  --text-title-h2: #3d7a36;
+  --text-title-h3: #9c6b16;
+  --text-title-h4: #2d5fb3;
+  --text-title-h5: #6f46a8;
+  --text-title-h6: #6f46a8;
+
+  /* Links and accents */
+  --text-link: #2d5fb3;
+  --text-accent: #c46a3a;
+  --text-accent-hover: #a8562b;
+  --interactive-accent: #c46a3a;
+  --interactive-accent-hover: #a8562b;
+
+  /* Muted text */
+  --text-muted: color-mix(in srgb, #1e1e2e 70%, transparent);
+  --text-faint: color-mix(in srgb, #1e1e2e 50%, transparent);
+
+  /* Code */
+  --code-normal: #1f6f68;
+  --syntax-keyword: #b83b54;
+  --syntax-string: #3d7a36;
+  --syntax-number: #9c6b16;
+  --syntax-comment: #6c655c;
+  --syntax-operator: #2d5fb3;
+  --syntax-def: #2d5fb3;
+
+  /* Errors and success */
+  --text-error: #b83b54;
+  --text-error-hover: #962c42;
+  --text-success: #3d7a36;
+
+  /* Tags */
+  --tag-color: #1f6f68;
+  --tag-background: #e3d8c6;
+
+  /* Graph */
+  --graph-line: #c9bfb0;
+  --graph-node: #c46a3a;
+  --graph-node-focused: #2d5fb3;
+  --graph-node-tag: #1f6f68;
+  --graph-node-attachment: #3d7a36;
+}
+
 /* Headers */
 .cm-header-1, .markdown-rendered h1 { color: var(--text-title-h1); }
 .cm-header-2, .markdown-rendered h2 { color: var(--text-title-h2); }
@@ -63,16 +128,16 @@
 
 /* Code blocks */
 .markdown-rendered code {
-  color: #8bd5ca;
+  color: var(--code-normal);
 }
 
 /* Syntax highlighting */
-.cm-s-obsidian span.cm-keyword { color: #ed8796; }
-.cm-s-obsidian span.cm-string { color: #a6da95; }
-.cm-s-obsidian span.cm-number { color: #eed49f; }
-.cm-s-obsidian span.cm-comment { color: #a5adcb; }
-.cm-s-obsidian span.cm-operator { color: #8aadf4; }
-.cm-s-obsidian span.cm-def { color: #8aadf4; }
+.cm-s-obsidian span.cm-keyword { color: var(--syntax-keyword); }
+.cm-s-obsidian span.cm-string { color: var(--syntax-string); }
+.cm-s-obsidian span.cm-number { color: var(--syntax-number); }
+.cm-s-obsidian span.cm-comment { color: var(--syntax-comment); }
+.cm-s-obsidian span.cm-operator { color: var(--syntax-operator); }
+.cm-s-obsidian span.cm-def { color: var(--syntax-def); }
 
 /* Links */
 .markdown-rendered a {
@@ -81,7 +146,7 @@
 
 /* Blockquotes */
 .markdown-rendered blockquote {
-  border-left-color: #fab387;
+  border-left-color: var(--interactive-accent);
 }
 
 /* Active elements */

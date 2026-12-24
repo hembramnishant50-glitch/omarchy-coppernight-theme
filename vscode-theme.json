@@ -38,8 +38,8 @@
         "regexp": "#8bd5ca",
         "operator": "#8aadf4",
         "keyword": "#c6a0f6",
-        "comment": {"foreground": "#5b6078", "fontStyle": "italic"},
-        "comment.documentation": {"foreground": "#5b6078", "fontStyle": "italic"}
+        "comment": {"foreground": "#a5adcb", "fontStyle": "italic"},
+        "comment.documentation": {"foreground": "#a5adcb", "fontStyle": "italic"}
     },
     "colors": {
         "foreground": "#cad3f5",
@@ -209,7 +209,7 @@
         "editorLineNumber.activeForeground": "#cad3f5",
         "editorLineNumber.dimmedForeground": "#5b607880",
         "editorCursor.background": "#11111b",
-        "editorCursor.foreground": "#a5adcb",
+        "editorCursor.foreground": "#ed8796",
         "editor.selectionBackground": "#31324460",
         "editor.selectionForeground": "#a5adcb",
         "editor.inactiveSelectionBackground": "#31324430",
@@ -540,7 +540,7 @@
         "terminal.findMatchHighlightBorder": "#eed49f60",
         "terminal.hoverHighlightBackground": "#fab38720",
         "terminalCursor.background": "#11111b",
-        "terminalCursor.foreground": "#a5adcb",
+        "terminalCursor.foreground": "#ed8796",
         "terminal.ansiBlack": "#11111b",
         "terminal.ansiRed": "#ed8796",
         "terminal.ansiGreen": "#a6da95",
@@ -561,7 +561,7 @@
         "terminalCommandDecoration.defaultBackground": "#5b6078",
         "terminalCommandDecoration.successBackground": "#a6da95",
         "terminalCommandDecoration.errorBackground": "#ed8796",
-        "terminalOverviewRuler.cursorForeground": "#a5adcb",
+        "terminalOverviewRuler.cursorForeground": "#ed8796",
         "terminalOverviewRuler.findMatchForeground": "#eed49f",
         "terminalStickyScroll.background": "#11111b",
         "terminalStickyScrollHover.background": "#5b607840",
@@ -852,7 +852,7 @@
             "scope": ["comment", "punctuation.definition.comment"],
             "settings": {
                 "fontStyle": "italic",
-                "foreground": "#5b6078"
+                "foreground": "#a5adcb"
             }
         },
         {

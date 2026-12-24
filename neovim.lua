@@ -4,7 +4,7 @@ return {
     priority = 1000,
     opts = {
       style = "night",
-      transparent = false,
+      transparent = true,
       styles = {
         sidebars = "dark",
         floats = "dark",

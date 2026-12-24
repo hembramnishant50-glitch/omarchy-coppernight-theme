@@ -1,6 +1,5 @@
 # Main background, empty for terminal default, need to be empty if you want transparent background
-theme[main_bg]="#11111b"
-theme_background=true
+theme[main_bg]=""
 
 # Main text color
 theme[main_fg]="#cad3f5"
@@ -20,6 +19,12 @@ theme[selected_fg]="#cad3f5"
 # Color of inactive/disabled text
 theme[inactive_fg]="#5b6078"
 
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#b8c0e0"
+
+# Background color of the percentage meters
+theme[meter_bg]="#313244"
+
 # Misc colors for processes box including mini cpu graphs, details memory graph and details status text
 theme[proc_misc]="#fab387"
 
@@ -31,13 +36,13 @@ theme[proc_box]="#fab387"
 theme[div_line]="#313244"
 
 # Gradient for all meters and graphs
-theme[temp_start]="#fab387"
+theme[temp_start]="#a6da95"
 theme[temp_mid]="#eed49f"
-theme[temp_end]="#a6da95"
+theme[temp_end]="#ed8796"
 
-theme[cpu_start]="#fab387"
+theme[cpu_start]="#a6da95"
 theme[cpu_mid]="#eed49f"
-theme[cpu_end]="#a6da95"
+theme[cpu_end]="#ed8796"
 
 theme[free_start]="#8bd5ca"
 theme[free_mid]="#8aadf4"
@@ -62,3 +67,18 @@ theme[download_end]="#8bd5ca"
 theme[upload_start]="#fab387"
 theme[upload_mid]="#eed49f"
 theme[upload_end]="#ed8796"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#8bd5ca"
+theme[process_mid]="#8aadf4"
+theme[process_end]="#c6a0f6"
+
+# Graph gradient colors (spectrum shades from background to foreground)
+theme[gradient_color_0]="#11111b"
+theme[gradient_color_1]="#1e1e2e"
+theme[gradient_color_2]="#313244"
+theme[gradient_color_3]="#5b6078"
+theme[gradient_color_4]="#6e738d"
+theme[gradient_color_5]="#a5adcb"
+theme[gradient_color_6]="#b8c0e0"
+theme[gradient_color_7]="#cad3f5"

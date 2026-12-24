@@ -132,7 +132,7 @@ border-alpha     = 1.0
 # Hover tooltips across the bar, panels, and buttons. background-alpha of
 # 0.97 mirrors the legacy hard-coded tooltip opacity.
 background       = "#11111b"
-background-alpha = 0.97
+background-alpha = 1.0
 text             = "#cad3f5"
 border           = "hyprland.active-border-foreground"
 border-alpha     = 1.0
@@ -154,7 +154,7 @@ countdown        = "#fab387"
 # dim layer behind the card; background is the card itself. Defaults
 # mirror [menu] with the card at 0.95 to preserve the legacy translucency.
 background                = "#11111b"
-background-alpha          = 0.95
+background-alpha          = 1.0
 text                      = "#cad3f5"
 border                    = "hyprland.active-border-foreground"
 border-alpha              = 1.0
@@ -208,9 +208,9 @@ accent           = "#fab387"
 # border-alpha applies to all three border states (they are mutually
 # exclusive in time).
 background       = "#11111b"
-background-alpha = 0.8
+background-alpha = 1.0
 text             = "#cad3f5"
-placeholder      = "#939ab2"
+placeholder      = "#a5adcb"
 text-error       = "#ed8796"
 border           = "hyprland.active-border"
 border-active    = "hyprland.active-border"
@@ -221,12 +221,10 @@ selection        = "#fab387"
 selection-alpha  = 0.45
 
 [image-picker]
-# Carousel-style picker. The picker has no card surface, so `scrim` is
-# the full-screen wash. Per-slice dim overlays and text outlines on top
-# of the scrim track the foundational background color directly.
+# Carousel-style picker shown directly over the desktop, with no card
+# surface or backdrop wash. Per-slice dim overlays and text outlines
+# track the foundational background color directly.
 # unselected-border-alpha softens carousel slices that aren't selected.
-scrim                   = "#11111b"
-scrim-alpha             = 0.5
 text                    = "#cad3f5"
 selected-border         = "#fab387"
 selected-border-alpha   = 1.0
